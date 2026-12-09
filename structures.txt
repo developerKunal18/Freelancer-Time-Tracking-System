@@ -1,0 +1,30 @@
+1. Features
+Add and manage client projects.
+Set hourly rates for each project.
+Record daily working hours.
+View all time entries.
+Search projects by name or client.
+Calculate total hours and billable amounts.
+Track active and completed projects.
+Generate project-wise reports.
+Export time entries to CSV.
+Store records permanently in JSON.
+
+2. Folder Structure
+Freelancer_Time_Tracker/
+│
+├── main.py
+├── tracker.py
+├── storage.py
+├── validators.py
+│
+├── data/
+│   ├── .gitkeep
+│   └── tracker.json
+│
+├── exports/
+│   └── .gitkeep
+│
+├── requirements.txt
+├── .gitignore
+└── README.md
