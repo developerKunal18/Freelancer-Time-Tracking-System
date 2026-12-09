@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Personal records
+data/tracker.json
+data/tracker.tmp
+
+# Generated reports
+exports/*.csv
